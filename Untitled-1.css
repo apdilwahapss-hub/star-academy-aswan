@@ -1,0 +1,161 @@
+/* أنماط عامة */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* أنماط الـ body */
+body {
+    font-family: 'Tajawal', sans-serif;
+    background: linear-gradient(135deg, #00ff00 0%, #063700 100%);
+    color: #ff0000;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* أنماط العناوين */
+h1 {
+    font-size: 3em;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 1em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* أنماط الفقرات */
+p {
+    font-size: 1.2em;
+    color: #f0f0f0;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.8em;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+
+/* أنماط الروابط للصور */
+a {
+    text-decoration: none;
+}
+
+/* أنماط الصور */
+img {
+    border-radius: 60px;
+    box-shadow: 0 8px 20px rgba(6, 6, 6, 0.347);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 2px solid rgba(0, 164, 8, 0.2);
+    cursor: pointer;
+}
+
+/* تأثير عند المرور على الصورة */
+img:hover {
+    transform: scale(1.0) rotate(2deg);
+    box-shadow: 0 12px 30px rgba(255, 255, 255, 0.5);
+}
+
+/* الرسوميات المتحركة */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Styles for born2010 page ===== */
+.container {
+    width: 86%;
+    max-width: 1000px;
+    margin: 2.5rem auto;
+    background: rgba(255, 255, 255, 0.091);
+    padding: 5rem;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.container h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    text-align: right;
+}
+
+/* جدول المواعيد */
+.schedule {
+    margin-top: 1rem;
+    color: #fff;
+    text-align:right;
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 10px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+}
+
+.schedule-table thead th {
+    background: rgba(255,255,255,0.06);
+    color: #fff;
+    padding: 0.9rem 0.7rem;
+    font-weight: 700;
+    text-align: right;
+    font-size: 1rem;
+}
+
+.schedule-table tbody td {
+    padding: 0.9rem 0.7rem;
+    border-top: 1px solid rgba(255,255,255,0.04);
+    font-size: 1rem;
+    vertical-align: middle;
+}
+
+.schedule-table tbody tr:nth-child(odd) {
+    background: rgba(255,255,255,0.01);
+}
+
+.schedule-note {
+    margin-top: 0.8rem;
+    font-size: 0.98rem;
+    color: #e8e8e8;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-bottom: 1rem;
+    padding: 0.6rem 1.1rem;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: transform 0.18s ease, background 0.18s ease;
+}
+
+.back-btn:hover {
+    transform: translateX(-6px);
+    background: rgba(255,255,255,0.12);
+}
+
+@media (max-width: 520px) {
+    h1 { font-size: 1.6rem; }
+    .schedule p { font-size: 1rem; }
+    .schedule-table thead { display: none; }
+    .schedule-table, .schedule-table tbody, .schedule-table tr, .schedule-table td { display: block; width: 100%; }
+    .schedule-table td { box-sizing: border-box; padding-left: 50%; position: relative; text-align: right; }
+    .schedule-table td:before { position: absolute; left: 0.8rem; top: 0.9rem; width: 45%; padding-right: 0.5rem; white-space: nowrap; color: #ffd54d; font-weight: 600; }
+    .schedule-table td:nth-of-type(1):before { content: "اليوم"; }
+    .schedule-table td:nth-of-type(2):before { content: "الوقت"; }
+    .schedule-table td:nth-of-type(3):before { content: "المكان"; }
+    .schedule-table td:nth-of-type(4):before { content: "ملاحظات"; }
+    .container { padding: 1rem; }
+}
+
+/* ===== end born2010 styles ===== */
